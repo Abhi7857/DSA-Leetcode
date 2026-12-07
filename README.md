@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/Abhi7857/DSA-Leetcode/tree/master/0014-longest-common-prefix) |
 | [0152-maximum-product-subarray](https://github.com/Abhi7857/DSA-Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0268-missing-number](https://github.com/Abhi7857/DSA-Leetcode/tree/master/0268-missing-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Abhi7857/DSA-Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/Abhi7857/DSA-Leetcode/tree/master/0014-longest-common-prefix) |
 | [0151-reverse-words-in-a-string](https://github.com/Abhi7857/DSA-Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0168-excel-sheet-column-title](https://github.com/Abhi7857/DSA-Leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0771-jewels-and-stones](https://github.com/Abhi7857/DSA-Leetcode/tree/master/0771-jewels-and-stones) |
@@ -101,4 +103,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0404-sum-of-left-leaves](https://github.com/Abhi7857/DSA-Leetcode/tree/master/0404-sum-of-left-leaves) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Abhi7857/DSA-Leetcode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
