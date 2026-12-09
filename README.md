@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Abhi7857/DSA-Leetcode/tree/master/0014-longest-common-prefix) |
 | [0152-maximum-product-subarray](https://github.com/Abhi7857/DSA-Leetcode/tree/master/0152-maximum-product-subarray) |
+| [0169-majority-element](https://github.com/Abhi7857/DSA-Leetcode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Abhi7857/DSA-Leetcode/tree/master/0268-missing-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Abhi7857/DSA-Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/Abhi7857/DSA-Leetcode/tree/master/1480-running-sum-of-1d-array) |
@@ -47,10 +48,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Abhi7857/DSA-Leetcode/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/Abhi7857/DSA-Leetcode/tree/master/0190-reverse-bits) |
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Abhi7857/DSA-Leetcode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Abhi7857/DSA-Leetcode/tree/master/0268-missing-number) |
 | [0771-jewels-and-stones](https://github.com/Abhi7857/DSA-Leetcode/tree/master/0771-jewels-and-stones) |
 ## Binary Search
@@ -60,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Abhi7857/DSA-Leetcode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Abhi7857/DSA-Leetcode/tree/master/0268-missing-number) |
 ## Two Pointers
 |  |
@@ -107,4 +111,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Abhi7857/DSA-Leetcode/tree/master/0014-longest-common-prefix) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Abhi7857/DSA-Leetcode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Abhi7857/DSA-Leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
